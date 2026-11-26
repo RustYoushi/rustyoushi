@@ -1,0 +1,717 @@
+{
+  "name": "rustyoushi",
+  "api": 1,
+  "sources": [
+    {
+      "id": "akazascans",
+      "name": "Akaza Scans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/akazascans.lua",
+      "sha256": "e3208cf45070898f974b370332b003b36faa385f78e64e872ef70e1f743c11f1",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "aquamanga",
+      "name": "Aqua Manga",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/aquamanga.lua",
+      "sha256": "56f2531a17145520494f89084acdc896e4b08750a540636df55a9b86921bc615",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "arenascans",
+      "name": "Arena Scans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/arenascans.lua",
+      "sha256": "f3f5279bdf4f6e97dbe75b39a8fee7fd3ef91b52cd75753bfdbb8ec1e4a33d92",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "asterscans",
+      "name": "Aster Scans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/asterscans.lua",
+      "sha256": "4898d496f22b7b3b5d76e1ca7fe676d1dda0b30fdcd4a7f8fbcda4f8dcfcdc5d",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "athreascans",
+      "name": "Athrea Scans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/athreascans.lua",
+      "sha256": "6b556d4af61e9b0f3096ea7a611c6f28872e2baea5c3997e7223a9cf7c94f64b",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "comizy",
+      "name": "Comizy",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/comizy.lua",
+      "sha256": "929417393d6863b288b556bc82e6b9117ef87d5d47c347deefc5f64d11a51a05",
+      "libs": [
+        "lib/common.lua",
+        "lib/mangak.lua"
+      ]
+    },
+    {
+      "id": "decadencescans",
+      "name": "Decadence Scans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/decadencescans.lua",
+      "sha256": "96dd42bd3b38b5377e672f668df2445fe08ec4204489e8e63e712a5b8e92c5d5",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "erisscans",
+      "name": "Eris Scans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/erisscans.lua",
+      "sha256": "a90d6af338855a66c7b6f1dbd6179654ddca71148ecf834f9e4cdb1f984863f9",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "erosscans",
+      "name": "Scythe Scans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/erosscans.lua",
+      "sha256": "b8e276e9308ee5ecae68933b138d9b78f59971465342f6b4410a0a4fa9f51996",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "evascans",
+      "name": "Eva Scans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/evascans.lua",
+      "sha256": "0081f2851b22ea9adc7fa2ba226d6b442f190caaa1e14ca864ad34a6f33b321d",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "ezmanga",
+      "name": "EZmanga",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/ezmanga.lua",
+      "sha256": "aaf1647095a266c8e678f8a755395c074333955ce06cb6af79a8abc1ebc252e9",
+      "libs": [
+        "lib/common.lua",
+        "lib/ezmanhwa.lua"
+      ]
+    },
+    {
+      "id": "galaxydegenscans",
+      "name": "GalaxyDegenScans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/galaxydegenscans.lua",
+      "sha256": "5aeb78afd9eecb30cf27c6524244d089cefdfc4811e2939d1a68ab27ecffbf1c",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "jinmangas",
+      "name": "Jinmangas",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/jinmangas.lua",
+      "sha256": "0a79d40201aaa6a5d50c86c2aaa163ea73d3b537eaa79182795475071f5d9b13",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "kewnscans",
+      "name": "Kewn Scans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/kewnscans.lua",
+      "sha256": "b02f2688249880f1811096cc910dae34dba204e6137be03531f70fd5e288f9c2",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "kingofshojo",
+      "name": "King of Shojo",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/kingofshojo.lua",
+      "sha256": "13def56ab85b6019f603b2c5f1799fa298b786c1d331adb4b5e524a39e83b380",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "ksgroupscans",
+      "name": "KSGroupScans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/ksgroupscans.lua",
+      "sha256": "a8943142633cdc96bfe6c4b42748a3e8ff09a3592e6bb93563b5c83c7ce701e8",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "lagoonscans",
+      "name": "Lagoon Scans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/lagoonscans.lua",
+      "sha256": "f70483d97eeac961933f7caee8bb0dcb43e1ed250b595083ae04cd21c9d8bb64",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "lhtranslation",
+      "name": "LHTranslation",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/lhtranslation.lua",
+      "sha256": "16c4cb1cdb1967f2357a29a59f50d116f4e9c096e1f0659e12fea2ef1362a59d",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "madarascans",
+      "name": "Madara Scans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/madarascans.lua",
+      "sha256": "7189f5a067fd31ace00ad38ca1108dccb6a9cd219a011d83904f8d1469b84924",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "mangabat",
+      "name": "MangaBat",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/mangabat.lua",
+      "sha256": "eb3d7935a2d5d7b2428c74404b1e4d86220b4740177a596c88253bc8d076ad87",
+      "libs": [
+        "lib/common.lua",
+        "lib/mangabox.lua"
+      ]
+    },
+    {
+      "id": "mangadex",
+      "name": "MangaDex",
+      "version": 2,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/mangadex.lua",
+      "sha256": "697c6e4ff0733760cb2e6cbade81fa32f6bd8b56f530ee477e5f14edc0027886",
+      "libs": []
+    },
+    {
+      "id": "mangadistrict",
+      "name": "Manga District",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/mangadistrict.lua",
+      "sha256": "5ee9610370c3ad43290681ae35ed7d40be772f334ab9a53601f488b7c91be7c7",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "mangafire",
+      "name": "MangaFire",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/mangafire.lua",
+      "sha256": "1a5b064d21cdd46cb615b112eb2728a7ecc64219d765bb21997fa6e633f81576",
+      "libs": [
+        "lib/common.lua"
+      ]
+    },
+    {
+      "id": "mangak",
+      "name": "MangaK",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/mangak.lua",
+      "sha256": "658e9a30ad2b8041de0545116ef1392b2a76dcd45bb1fe2c7bb916d0577f18c0",
+      "libs": [
+        "lib/common.lua",
+        "lib/mangak.lua"
+      ]
+    },
+    {
+      "id": "mangakakalot",
+      "name": "Mangakakalot",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/mangakakalot.lua",
+      "sha256": "ae902d9eba675d4a673734c93397a61623905554e1c5634ec307435261dcd73a",
+      "libs": [
+        "lib/common.lua",
+        "lib/mangabox.lua"
+      ]
+    },
+    {
+      "id": "mangakatana",
+      "name": "MangaKatana",
+      "version": 2,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/mangakatana.lua",
+      "sha256": "e80573a26cb7493cc6198bf359f0344a1a4f974cd749428d5745377ec8f26d80",
+      "libs": []
+    },
+    {
+      "id": "mangaowlio",
+      "name": "MangaOwl.io (unoriginal)",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/mangaowlio.lua",
+      "sha256": "aa871a776699858a465f113e8cab1c3dbec5046ca25a6b7f0a87ff5813af8414",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "mangareadorg",
+      "name": "MangaRead.org",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/mangareadorg.lua",
+      "sha256": "b7c04771eb5150a575e853193354e711fcf53e31174f788b5dd4b068db3321d3",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "mangasushi",
+      "name": "Mangasushi",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/mangasushi.lua",
+      "sha256": "9dbcb980dace502900b81d626efc79cb3046efc4c03fc7e077dc47bbcfd2b6c1",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "mangatrend",
+      "name": "Manga Trend",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/mangatrend.lua",
+      "sha256": "7612f4873e1a4831f9be974397db99576e54e262dfc342ad711bcc7f779c2ea5",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "manhuanext",
+      "name": "Manhuanext",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/manhuanext.lua",
+      "sha256": "04ca6d0254c04d2338412474966009b970c2986cb2d52fa964ed6e9687be2dbb",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "manhuaplus",
+      "name": "Manhua Plus",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/manhuaplus.lua",
+      "sha256": "2b3040cb0d76b0bb28b3924d369556c93edd49eee06609726294feda7af6a8cf",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "manhwareads",
+      "name": "Manhwa Reads",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/manhwareads.lua",
+      "sha256": "e7f0746f36fa00c15afb9168a5f55e876023e023dba89aa46349f4e110ca2ad1",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "mgeko",
+      "name": "MangaGeko",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/mgeko.lua",
+      "sha256": "167ee3c29283753191552853af74f4dbecfdb9c7b02b0cfd5dbe774dae50acaa",
+      "libs": [
+        "lib/common.lua"
+      ]
+    },
+    {
+      "id": "nyanukafe",
+      "name": "Nyanu Kafe",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/nyanukafe.lua",
+      "sha256": "4867c685d9c72cb03b01fc5d1d16ee15d2d14c3721485ecc87f739222fa9ad52",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "qiscans",
+      "name": "Qi Scans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/qiscans.lua",
+      "sha256": "ce95da4b81a5285b8117172bbde9b79c211e0c09675b4bc630178c2c67272eac",
+      "libs": [
+        "lib/common.lua",
+        "lib/ezmanhwa.lua"
+      ]
+    },
+    {
+      "id": "rizzcomic",
+      "name": "Rizz Comic",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/rizzcomic.lua",
+      "sha256": "758640853ce01b5cd33b5644e20f2aec26ad1824c9160dcd7162d9a360cfd336",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "rokaricomics",
+      "name": "RokariComics",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/rokaricomics.lua",
+      "sha256": "d13bb383b33a4b66af872d02a3c3fbf6b44ab6b9c90bea53db90c13c145049fb",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "s2manga",
+      "name": "S2Manga",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/s2manga.lua",
+      "sha256": "6337b1ebd58fa1e515b1e2a02fb490dddd7c2bb1e7fa64a79567be3f6e808321",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "suryascans",
+      "name": "Genz Toons",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/suryascans.lua",
+      "sha256": "990581094d0d6a295fad321e4b67974d3c575536b00f5a0086a9104435dadf60",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "thunderscans",
+      "name": "Thunder Scans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/thunderscans.lua",
+      "sha256": "ac563333485bfcf4f668ea4328942cb0b84fe37ae9e4786074cdbe696af17c4e",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "timelesstoons",
+      "name": "TimelessToons",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/timelesstoons.lua",
+      "sha256": "90ef4bdaf91e215598d1b5f0e8addd6fe8434d2fc115cf6d75c6bb4e342d8635",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "toontop",
+      "name": "ToonTop",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/toontop.lua",
+      "sha256": "196e23c3b34cbbe2156af58bc752110c34ddfb5f2bd87c77db96ce2c104092fc",
+      "libs": [
+        "lib/common.lua",
+        "lib/mangak.lua"
+      ]
+    },
+    {
+      "id": "topmanhuanet",
+      "name": "TopManhua.net",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/topmanhuanet.lua",
+      "sha256": "d6658d0b198e7a84be23fda5969a2e21ef0a979524c18e938c0b83165b0cf5ac",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "tritiniascans",
+      "name": "TritiniaScans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/tritiniascans.lua",
+      "sha256": "4e3f57dd623d1b1be8cbaaa546a19e1ad61e00ecc2c228452f4bdf5a2a42644c",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "wearehunger",
+      "name": "KokoMangas",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/wearehunger.lua",
+      "sha256": "085f0ea4fa1a9f95b8b9d73e0997ba37fd66d644bcfc5240ff0ba65d64473132",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "weebcentral",
+      "name": "WeebCentral",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/weebcentral.lua",
+      "sha256": "04eea792b564be644c90bb7c62874bae4de71825607353768d5f46e041113d90",
+      "libs": []
+    },
+    {
+      "id": "writerscans",
+      "name": "Writer Scans",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/writerscans.lua",
+      "sha256": "e11397a1933b3073efe7efde170b5378bf5d9278e784322ea156ba0bdd1e723f",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "yakshacomics",
+      "name": "YakshaComics",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/yakshacomics.lua",
+      "sha256": "ee726813bf244e412bb23e541035d18240c4da88ec52c8c09bacf5725f7dc392",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    },
+    {
+      "id": "zinmanga",
+      "name": "Zinmanga",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/zinmanga.lua",
+      "sha256": "550c84f8fc8f1fa31ffa8d49215d30b7ddffd118fd3c890ece26e66c5ce13124",
+      "libs": [
+        "lib/common.lua",
+        "lib/html_reader.lua"
+      ]
+    }
+  ],
+  "libs": [
+    {
+      "file": "lib/common.lua",
+      "sha256": "9c5fd81f998a62834bef8b4ffdbc5d1f830640379efc158c8e5d75372d84edcd"
+    },
+    {
+      "file": "lib/ezmanhwa.lua",
+      "sha256": "d76bf76ef4f1cda37036615bcb6e180cda12428749b5ded96ee710873be1e875"
+    },
+    {
+      "file": "lib/html_reader.lua",
+      "sha256": "1f4e023894edd5d9a7ea38262214dad6871f3bbd361b1a66eb1b491f489f2f25"
+    },
+    {
+      "file": "lib/mangabox.lua",
+      "sha256": "461abeb7bc2fa0088d9edbefb65d46c93246b6fd9fb9477c55b16f6041e93476"
+    },
+    {
+      "file": "lib/mangak.lua",
+      "sha256": "de29590ab97d8bf25e4f3aa5349cdc91c14f97345986940efe274a501569e90a"
+    }
+  ]
+}

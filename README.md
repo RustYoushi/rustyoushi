@@ -1,42 +1,39 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
+# RustYoushi for Hon
 
-# rustyoushi
+RustYoushi is a signed repository of 50 English manga, manhwa, and manhua source plugins for [Hon](https://github.com/OseSem/hon), the terminal manga reader. It includes MangaDex, Mangakakalot, MangaFire, MangaBat, MangaK, MangaGeko, WeebCentral, and MangaKatana. See the [full source list](index.json).
 
-Rust implementations of five popular Keiyoushi manga sources. A small Android adapter packages them together as one experimental extension for Mihon versions that support the **1.6 extension API**.
+## Install
 
-## Included sources
-
-| Source | Keiyoushi package name | APK downloads |
-| --- | --- | ---: |
-| MangaDex | `all.mangadex` | 132,657 |
-| Mangakakalot | `en.mangakakalot` | 82,753 |
-| Manganato | `en.manganelo` | 51,471 |
-| MangaK | `en.mangabuddy` | 47,104 |
-| MangaFire | `all.mangafire` | 43,289 |
-
-Counts are from the public Keiyoushi GitHub release assets on November 26, 2026. They sum Android APK downloads across the available releases and are an estimate of popularity. Downloads can include updates and repeat installs. [Keiyoushi releases](https://github.com/keiyoushi/extensions/releases)
-
-Each source implements popular titles, latest updates, title search, details, chapters, and page links. During live checks Manganato's search page returned HTTP 403. Its popular and latest lists, details, chapters, and page links worked. The first version focuses on those core operations. Source-specific filters, account features, and reader preferences vary from the Keiyoushi originals. The extension uses distinct source names and IDs, so existing library entries stay connected to their original extensions unless migrated manually.
-
-## Build and install
-
-The build requires a current stable Rust toolchain, JDK 17 or newer, the Android SDK with Platform 37, Android NDK 28.2.13676358, and `cargo-ndk`.
+With Hon and Git installed, run:
 
 ```sh
-rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android
-cargo install cargo-ndk --version 4.1.2 --locked
-./android/build-apk.sh
+hon repo add --git https://github.com/RustYoushi/rustyoushi.git
+hon source list
+hon source install mangadex
 ```
 
-Transfer `android/app/build/outputs/apk/debug/app-debug.apk` to your phone, open it to install, then go to **Browse → Extensions** in Mihon and trust rustyoushi to enable its sources. This package is signed for local testing.
+Replace `mangadex` with any source ID from the list. Run `hon source update` for updates. If you already use another Hon repository that offers the same source ID, Hon uses its normal repository ordering to choose the provider.
 
-## Try a source on a computer
+## How sources were selected
+
+The collection prioritizes popular Keiyoushi sources by public Android package downloads and includes the three sources from the Hon reference repository. The download counts are an estimate of popularity. Each included source returned search results, chapter listings, and page links in a live Hon check. Availability can change when the websites change. Sources that require purchase or login may have fewer chapters available.
+
+Plugins use Hon's Lua API. Related sites share an implementation so a fix can cover an entire group at once.
+
+## Updating the repository
+
+After changing a source or its shared code, raise the versions of the affected source files. Build and sign the index with the existing RustYoushi signing key:
 
 ```sh
-cargo run --release -- mangadex en '{"action":"search","page":1,"query":"Yotsuba"}'
-cargo test --locked --all-features
+hon source index .
+minisign -Sm index.json -s ~/.minisign/rustyoushi-hon.key
+minisign -Vm index.json -p key.pub
 ```
 
-The Rust engine reuses network connections and compiled HTML selectors. It reads only the fields it needs, caps response sizes, and hands image URLs directly to Mihon for downloading. The Android package uses optimized Rust builds and supports arm64, ARMv7, and x86-64.
+Commit the source changes, index, and signature together. Hon pins the public key on first use. Keep the secret key outside Git.
 
-Source behavior adapted from the Apache-2.0 licensed [Keiyoushi extensions source](https://github.com/keiyoushi/extensions-source/tree/5244cf4934b6e6ef3e6213440c3e1e12d8c94c1e).
+## Credits
+
+MangaDex, MangaKatana, and WeebCentral come from [OseSem/hon-sources](https://github.com/OseSem/hon-sources/tree/65e024da7c34269ed2eb298903566c416f0c8292). Other adapters were informed by [Keiyoushi](https://github.com/keiyoushi/extensions-source/tree/5244cf4934b6e6ef3e6213440c3e1e12d8c94c1e). RustYoushi hosts plugin code and metadata. The sites host the manga.
+
+Licensed under [Apache 2.0](LICENSE).
