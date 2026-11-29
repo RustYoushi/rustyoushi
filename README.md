@@ -1,6 +1,6 @@
 # RustYoushi for Hon
 
-RustYoushi is a signed repository of 50 English manga, manhwa, and manhua source plugins for [Hon](https://github.com/OseSem/hon), the terminal manga reader. It includes MangaDex, Mangakakalot, MangaFire, MangaBat, MangaK, MangaGeko, WeebCentral, and MangaKatana. See the [full source list](index.json).
+RustYoushi is a signed repository of 51 English manga, manhwa, and manhua source plugins for [Hon](https://github.com/OseSem/hon), the terminal manga reader. It includes MangaDex, Mangakakalot, MangaFire, MangaBat, MangaK, MangaGeko, WeebCentral, MangaKatana, and WEBTOON. See the [full source list](index.json).
 
 ## Install
 

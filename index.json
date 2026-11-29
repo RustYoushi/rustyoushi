@@ -639,6 +639,19 @@
       ]
     },
     {
+      "id": "webtoon",
+      "name": "WEBTOON",
+      "version": 1,
+      "lang": "en",
+      "nsfw": false,
+      "api": 1,
+      "file": "sources/webtoon.lua",
+      "sha256": "e62ea5d2cbaf715a955cb880569c1cbb31d9045f8d05578fcd29bd803ff63de2",
+      "libs": [
+        "lib/common.lua"
+      ]
+    },
+    {
       "id": "weebcentral",
       "name": "WeebCentral",
       "version": 1,
