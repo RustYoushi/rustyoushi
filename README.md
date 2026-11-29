@@ -1,42 +1,38 @@
-<p align="center">
-  <img src="assets/manga-dokoro.png" width="192" alt="A manga volume with a vermilion shop curtain">
-</p>
+<img src="assets/manga-dokoro.png" width="112" alt="An open manga volume with a vermilion shop curtain">
 
-<h1 align="center">Manga Dokoro</h1>
+# Manga Dokoro
 
-<p align="center">
-  51 English sources for <a href="https://github.com/OseSem/hon">Hon</a>, the terminal manga reader.
-</p>
+English manga, manhwa, and manhua sources for **Hon**, the terminal manga reader.
 
-<p align="center">
-  <a href="#get-started">Get started</a> ·
-  <a href="index.json">Browse all sources</a> ·
-  <a href="../../issues">Report a broken source</a>
-</p>
+| Sources | Need help? |
+| --- | --- |
+| [Browse all 51 sources](index.json) | [Report a broken source](https://github.com/manga-dokoro/manga-dokoro/issues/new) |
 
-## Get started
+## Usage
 
 With Hon and Git installed, add the repository and install a source.
 
 ```sh
 hon repo add --git https://github.com/manga-dokoro/manga-dokoro.git
 hon source install mangadex
-hon search "Yotsuba"
 ```
 
-Run `hon source list` to see the full catalog and `hon source update` to update installed sources. If you already added this repository before its rename, run `hon repo list` to check the address Hon has saved. GitHub currently redirects the previous address.
+- Run `hon source list` to see the available source IDs, including `webtoon`, `mangafire`, and `weebcentral`.
+- Run `hon search "Yotsuba"` to search your installed sources.
+- Run `hon source update` to refresh installed sources.
 
-## In the catalog
+### Source code
 
-The catalog includes **MangaDex**, **WEBTOON**, **MangaFire**, **Mangakakalot**, **MangaBat**, **MangaK**, **MangaGeko**, **WeebCentral**, and **MangaKatana**. The [full catalog](index.json) lists each source ID you can use with `hon source install`.
+Plugins live in [`sources/`](sources/) and shared code lives in [`lib/`](lib/). The catalog draws on [Keiyoushi](https://github.com/keiyoushi/extensions-source) and uses Hon’s signed source format.
 
-The selection draws on Keiyoushi download counts and includes the three sources from the original Hon source repository. Site availability can change, and some sites reserve episodes for signed-in or paying readers.
+### Report issues
 
-## Contributing
+Include the source name, the series or episode, and any error Hon shows.
 
-Open an issue with the source name and a series or episode that shows the problem. When changing a plugin or a shared library, bump the version of each affected source.
+<details>
+<summary>Publishing changes</summary>
 
-Maintainers regenerate and sign the catalog using the existing private key.
+Bump the version of every source affected by a plugin or shared code change. Use the existing signing key to rebuild and sign the catalog.
 
 ```sh
 hon source index .
@@ -46,10 +42,8 @@ minisign -Sm index.json -s "$MANGA_DOKORO_SIGNING_KEY"
 minisign -Vm index.json -p key.pub
 ```
 
-Set `MANGA_DOKORO_SIGNING_KEY` to the path of the private key. Commit the plugin changes, index, and signature together. Hon verifies the signed catalog with the public key pinned on first use.
+Set `MANGA_DOKORO_SIGNING_KEY` to the path of the private key. Commit the plugin changes, index, and signature together.
 
-## Credits
-
-MangaDex, MangaKatana, and WeebCentral come from [OseSem/hon-sources](https://github.com/OseSem/hon-sources/tree/65e024da7c34269ed2eb298903566c416f0c8292). Other plugins draw on [Keiyoushi](https://github.com/keiyoushi/extensions-source/tree/5244cf4934b6e6ef3e6213440c3e1e12d8c94c1e). Manga Dokoro hosts plugin code and catalog metadata.
+</details>
 
 [Apache License 2.0](LICENSE)
