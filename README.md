@@ -19,7 +19,7 @@
 With Hon and Git installed, add the repository and install a source.
 
 ```sh
-hon repo add --git https://github.com/RustYoushi/manga-dokoro.git
+hon repo add --git https://github.com/manga-dokoro/manga-dokoro.git
 hon source install mangadex
 hon search "Yotsuba"
 ```
