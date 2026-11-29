@@ -1,0 +1,22 @@
+name: Catalog
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify the catalog signature
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes minisign
+          minisign -Vm index.json -p key.pub
+      - name: Check that the catalog matches the source files
+        run: python3 .github/verify_catalog.py

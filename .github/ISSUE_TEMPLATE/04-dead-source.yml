@@ -1,0 +1,27 @@
+name: Report an offline or closed source
+description: Report a source that appears to have shut down.
+title: '[Offline source] '
+labels:
+- bug
+body:
+- type: input
+  id: source
+  attributes:
+    label: Source name or ID
+    description: Use a name from hon source list if you can.
+    placeholder: webtoon
+  validations:
+    required: true
+- type: input
+  id: homepage
+  attributes:
+    label: Website URL
+  validations:
+    required: true
+- type: textarea
+  id: observed
+  attributes:
+    label: What happens when you open the site?
+    description: Include when you last checked and any shutdown announcement.
+  validations:
+    required: true

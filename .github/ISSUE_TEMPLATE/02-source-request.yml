@@ -1,0 +1,39 @@
+name: Request a source
+description: Suggest a manga, manhwa, or manhua site to add.
+title: '[Source request] '
+labels:
+- enhancement
+body:
+- type: input
+  id: site
+  attributes:
+    label: Website name
+  validations:
+    required: true
+- type: input
+  id: homepage
+  attributes:
+    label: Website URL
+    placeholder: https://example.com
+  validations:
+    required: true
+- type: input
+  id: language
+  attributes:
+    label: Reading language
+    placeholder: English
+  validations:
+    required: true
+- type: input
+  id: example
+  attributes:
+    label: A publicly readable series or chapter URL
+  validations:
+    required: true
+- type: textarea
+  id: notes
+  attributes:
+    label: Anything else?
+    description: Mention login or app requirements if you know them.
+  validations:
+    required: false

@@ -1,0 +1,33 @@
+name: Report a website address change
+description: Tell us when an existing source moves to a new address.
+title: '[URL change] '
+labels:
+- bug
+body:
+- type: input
+  id: source
+  attributes:
+    label: Source name or ID
+    description: Use a name from hon source list if you can.
+    placeholder: webtoon
+  validations:
+    required: true
+- type: input
+  id: old-url
+  attributes:
+    label: Previous website URL
+  validations:
+    required: true
+- type: input
+  id: new-url
+  attributes:
+    label: New official website URL
+  validations:
+    required: true
+- type: textarea
+  id: evidence
+  attributes:
+    label: How did you find the new address?
+    description: A redirect, announcement, or working series URL helps.
+  validations:
+    required: false

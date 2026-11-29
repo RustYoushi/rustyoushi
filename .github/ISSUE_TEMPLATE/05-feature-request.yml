@@ -1,0 +1,24 @@
+name: Request a feature
+description: Suggest an improvement to a source or to the catalog.
+title: '[Feature] '
+labels:
+- enhancement
+body:
+- type: input
+  id: affected
+  attributes:
+    label: Affected source or part of the catalog
+  validations:
+    required: false
+- type: textarea
+  id: problem
+  attributes:
+    label: What are you trying to do?
+  validations:
+    required: true
+- type: textarea
+  id: idea
+  attributes:
+    label: What would help?
+  validations:
+    required: true
