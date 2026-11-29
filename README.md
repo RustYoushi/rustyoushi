@@ -6,14 +6,14 @@ English manga, manhwa, and manhua sources for **Hon**, the terminal manga reader
 
 | Sources | Need help? |
 | --- | --- |
-| [Browse all 51 sources](index.json) | [Open an issue](https://github.com/manga-dokoro/manga-dokoro/issues/new/choose) |
+| [Browse all 51 sources](index.json) | [Open an issue](https://github.com/manga-dokoro/extensions/issues/new/choose) |
 
 ## Usage
 
 With Hon and Git installed, add the repository and install a source.
 
 ```sh
-hon repo add --git https://github.com/manga-dokoro/manga-dokoro.git
+hon repo add --git https://github.com/manga-dokoro/extensions.git
 hon source install mangadex
 ```
 

@@ -1,6 +1,6 @@
 # Contributing to Manga Dokoro
 
-Use the [issue forms](https://github.com/manga-dokoro/manga-dokoro/issues/new/choose) to report bugs, request sources, or tell us when a site moves.
+Use the [issue forms](https://github.com/manga-dokoro/extensions/issues/new/choose) to report bugs, request sources, or tell us when a site moves.
 
 ## Test a source
 
