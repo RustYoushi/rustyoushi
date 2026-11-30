@@ -31,4 +31,8 @@ Include the source name, the series or episode, and any error Hon shows.
 
 See [Contributing](CONTRIBUTING.md) for plugin testing and catalog publishing.
 
+## Copyright and takedowns
+
+See [Copyright and DMCA](DMCA.md) for takedown requests.
+
 [Apache License 2.0](LICENSE)
